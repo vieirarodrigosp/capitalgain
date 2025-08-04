@@ -1,0 +1,6 @@
+capitalgain:
+  tax:
+    exemption-limit: 20000.00
+    rate: 0.20
+    scale: 2
+    rounding-mode: HALF_UP
